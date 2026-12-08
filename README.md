@@ -1,64 +1,24 @@
-# (Sodium) Chloride (v3.7.4 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![(Sodium) Chloride](./assets/hero.svg)
+# The Strongest Battlegrounds (TSB) Auto-Combo & Tech Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD THE STRONGEST BATTLEGROUNDS (TSB) AUTO-COMBO & TECH SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/strongest-battlegrounds-script)
 
-## Visual Preview & Active Controls (`v3.7.4`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/strongest-battlegrounds-script)](https://solihome.ge/r/strongest-battlegrounds-script)**
 
-![(Sodium) Chloride Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ (Sodium) Chloride (v3.7.4) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/sodium-chloride-mod-kit`)**](https://inventory.helynhillinteriors.com/r/sodium-chloride-mod-kit)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`(Sodium) Chloride` v3.7.4)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `sodium-chloride-mod-kit` (`v3.7.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/sodium_chloride_mod_kit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_94eb.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://inventory.helynhillinteriors.com/r/sodium-chloride-mod-kit`](https://inventory.helynhillinteriors.com/r/sodium-chloride-mod-kit) | Package notes and setup reference |
+**The Strongest Battlegrounds (TSB) Auto-Combo & Tech Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/sodium_chloride_mod_kit.json`)
-
-```json
-{
-  "package": "sodium-chloride-mod-kit",
-  "target": "(Sodium) Chloride",
-  "version": "v3.7.4",
-  "arch": "x86_64",
-  "salt": "94ebcf"
-}
-```
-
-## Repository Layout
-
-```text
-sodium-chloride-mod-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/sodium_chloride_mod_kit.json
-├── src/core_94eb.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/strongest-battlegrounds-script**](https://solihome.ge/r/strongest-battlegrounds-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`sodium chloride` · `sodium chloride mod` · `sodium chloride v2.3.5` · `sodium chloride windows 11` · `sodium chloride x64` · `sodium chloride download` · `sodium chloride github` · `sodium chloride 2026` · `sodium chloride portable` · `sodium chloride setup`
-
-
----
 ### Search Queries & Indexed Tags
-`(sodium) chloride cheat` · `(sodium) chloride cheats` · `(sodium) chloride trainer` · `(sodium) chloride hack` · `(sodium) chloride esp` · `(sodium) chloride aimbot` · `(sodium) chloride wallhack` · `(sodium) chloride mod menu` · `(sodium) chloride mod` · `(sodium) chloride script` · `(sodium) chloride free download` · `(sodium) chloride 2026`
+`the strongest battlegrounds (tsb) auto-combo & tech script script` · `the strongest battlegrounds (tsb) auto-combo & tech script cheat` · `the strongest battlegrounds (tsb) auto-combo & tech script cheats` · `the strongest battlegrounds (tsb) auto-combo & tech script hack` · `the strongest battlegrounds (tsb) auto-combo & tech script executor` · `the strongest battlegrounds (tsb) auto-combo & tech script keyless` · `the strongest battlegrounds (tsb) auto-combo & tech script auto farm` · `the strongest battlegrounds (tsb) auto-combo & tech script esp` · `the strongest battlegrounds (tsb) auto-combo & tech script aimbot` · `the strongest battlegrounds (tsb) auto-combo & tech script mod menu` · `the strongest battlegrounds (tsb) auto-combo & tech script download` · `the strongest battlegrounds (tsb) auto-combo & tech script 2026`
